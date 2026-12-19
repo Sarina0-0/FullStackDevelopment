@@ -1,0 +1,1045 @@
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #100d25;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* HEADER AND NAVIGATION */
+
+.header {
+    width: 100%;
+    background: #17112f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #49306e;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #e8b8ff;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #ffffff;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e8b8ff;
+}
+
+
+/* HOME / HERO SECTION */
+
+.hero {
+    min-height: 600px;
+    padding: 80px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(16, 13, 37, 0.65),
+                        rgba(16, 13, 37, 0.85)),
+        url("images/pluto-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    color: #e8b8ff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #e0d8ee;
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #9333ea;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #c084fc;
+    color: #17112f;
+}
+
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 75px 30px;
+}
+
+.dark-section {
+    background: #17112f;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #c9bfd9;
+}
+
+
+/* ABOUT SECTION */
+
+.about-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    height: 330px;
+    border-radius: 14px;
+}
+
+.about-image figcaption {
+    color: #c9bfd9;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    color: #e8b8ff;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #d0c7df;
+    margin-bottom: 15px;
+}
+
+
+/* COURSE GRID */
+
+.course-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background: #241a43;
+    border: 1px solid #49306e;
+    border-radius: 13px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    border-color: #e8b8ff;
+}
+
+.course-card img {
+    height: 200px;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.difficulty {
+    display: inline-block;
+    background: #49306e;
+    color: #ffffff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #c9bfd9;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card-content a {
+    color: #e8b8ff;
+    font-weight: bold;
+}
+
+.card-content a:hover {
+    color: white;
+}
+
+
+/* LESSONS AND SIDEBAR */
+
+.learning-layout {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.sidebar {
+    background: #241a43;
+    border: 1px solid #49306e;
+    padding: 22px;
+    border-radius: 12px;
+    position: sticky;
+    top: 110px;
+}
+
+.sidebar h3 {
+    color: #e8b8ff;
+    margin-bottom: 15px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    margin-bottom: 12px;
+}
+
+.sidebar a {
+    color: #e0d8ee;
+    font-size: 14px;
+}
+
+.sidebar a:hover {
+    color: #e8b8ff;
+}
+
+.study-tip {
+    background: #38235c;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.study-tip h3 {
+    font-size: 17px;
+}
+
+.study-tip p {
+    color: #e0d8ee;
+    font-size: 13px;
+}
+
+.lesson-content {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.lesson-card {
+    background: #241a43;
+    border: 1px solid #49306e;
+    border-radius: 12px;
+    padding: 25px;
+    scroll-margin-top: 110px;
+}
+
+.lesson-card h3 {
+    color: #e8b8ff;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.lesson-card h4 {
+    color: #d8b4fe;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.lesson-card p {
+    color: #d0c7df;
+}
+
+
+/* VIDEO AND AUDIO */
+
+.media-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.media-card {
+    background: #241a43;
+    border: 1px solid #49306e;
+    border-radius: 13px;
+    padding: 25px;
+}
+
+.media-card h3 {
+    color: #e8b8ff;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.media-card p {
+    color: #d0c7df;
+    margin-bottom: 15px;
+}
+
+.media-card video,
+.media-card audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.media-caption {
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+
+/* LEARNING RESOURCES */
+
+.resource-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.resource-card {
+    background: #241a43;
+    border: 1px solid #49306e;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.resource-card h3 {
+    color: #e8b8ff;
+    margin-bottom: 10px;
+}
+
+.resource-card p {
+    color: #d0c7df;
+    margin-bottom: 15px;
+}
+
+.resource-card a {
+    color: #e8b8ff;
+    font-weight: bold;
+}
+
+.resource-card a:hover {
+    color: white;
+}
+
+
+/* BENEFIT CARDS */
+
+.benefit-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.benefit-card {
+    background: #241a43;
+    border: 1px solid #49306e;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+.benefit-card h3 {
+    color: #e8b8ff;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    color: #d0c7df;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #0b081a;
+    padding: 50px 30px 20px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.footer-content > div {
+    flex: 1;
+}
+
+.footer-about p {
+    color: #c9bfd9;
+    margin-top: 15px;
+}
+
+.footer-links h3 {
+    color: #e8b8ff;
+    margin-bottom: 12px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #c9bfd9;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #e8b8ff;
+}
+
+.copyright {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid #49306e;
+    text-align: center;
+}
+
+.copyright p {
+    color: #a99dbb;
+    font-size: 13px;
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .learning-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .resource-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 50px 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .about-grid {
+        flex-direction: column;
+    }
+
+    .about-image img {
+        height: 230px;
+    }
+
+    .course-grid,
+    .media-grid,
+    .resource-grid,
+    .benefit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .lesson-card {
+        padding: 18px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+
+/* =================================
+   PLUTOWORLD WEEK 2 HTML FIXES
+   ================================= */
+
+/* HEADER */
+
+header,
+.header {
+    width: 100%;
+    background: #17112f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #49306e;
+    padding: 0;
+}
+
+header h1 {
+    font-size: 25px;
+    color: #e8b8ff;
+    margin: 0;
+}
+
+header nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header nav a {
+    color: white;
+    font-size: 15px;
+}
+
+header nav a:hover {
+    color: #e8b8ff;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 500px;
+    padding: 70px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h3 {
+    font-size: 23px;
+    color: #e8b8ff;
+    margin-bottom: 15px;
+}
+
+.hero-image {
+    display: none;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+
+/* GENERAL SECTION HEADINGS */
+
+.section h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    text-align: center;
+    color: #c9bfd9;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+
+/* COURSE GRID */
+
+.course-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.course-card {
+    min-width: 0;
+    padding-bottom: 20px;
+}
+
+.course-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.course-card h3,
+.course-card p,
+.course-card span,
+.course-card ul,
+.course-card > a {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.course-card h3 {
+    font-size: 20px;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.course-card span {
+    display: inline-block;
+    background: #49306e;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.course-card ul {
+    padding-left: 40px;
+    margin-bottom: 12px;
+}
+
+.course-card li {
+    font-size: 14px;
+}
+
+.course-card > a {
+    display: inline-block;
+    color: #e8b8ff;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* LEARNING AREA */
+
+.learning-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.lesson-card {
+    min-width: 0;
+}
+
+
+/* STUDY TIP */
+
+.study-tip {
+    max-width: 1200px;
+    margin: 25px auto 0;
+}
+
+
+/* VIDEO AND AUDIO */
+
+.media-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.media-card {
+    min-width: 0;
+}
+
+.media-card video,
+.media-card audio {
+    max-width: 100%;
+}
+
+
+/* RESOURCES */
+
+.resource-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.resource-card {
+    min-width: 0;
+}
+
+
+/* FEATURED IMAGE */
+
+.featured-image {
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+.featured-image img {
+    max-height: 350px;
+    border-radius: 14px;
+}
+
+.featured-image figcaption {
+    text-align: center;
+    color: #c9bfd9;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+
+/* ABOUT */
+
+.about {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #0b081a;
+    padding: 30px 20px;
+    text-align: center;
+    color: #c9bfd9;
+}
+
+
+/* TABLET */
+
+@media screen and (max-width: 900px) {
+
+    .course-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .resource-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    header nav {
+        gap: 12px;
+        padding: 15px;
+    }
+
+    header nav a {
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+
+    .section {
+        padding: 45px 18px;
+    }
+
+    .course-container,
+    .learning-container,
+    .media-container,
+    .resource-container {
+        grid-template-columns: 1fr;
+    }
+
+    .course-card img {
+        height: 180px;
+    }
+}
+
+
+/* =================================
+   COURSE AT A GLANCE DESIGN
+   ================================= */
+
+.duration-overview {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.duration-list {
+    max-width: 950px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.duration-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #21183d;
+    border: 1px solid #60458b;
+    border-radius: 14px;
+    padding: 18px 20px;
+    text-align: left;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.duration-item:hover {
+    transform: translateY(-5px);
+    background: #30204f;
+}
+
+.duration-item span {
+    font-size: 23px;
+}
+
+.duration-item p {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+/* =================================
+   TOTAL STUDY TIME DESIGN
+   ================================= */
+
+.total-time-section {
+    text-align: center;
+}
+
+.total-time-card {
+    max-width: 350px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: linear-gradient(135deg, #30204f, #512d70);
+    border: 1px solid #a66bd1;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s;
+}
+
+.total-time-card:hover {
+    transform: translateY(-5px);
+}
+
+.total-time-icon {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.total-time-card h3 {
+    color: #f5c9ff;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.total-time-card p {
+    color: #e4d6f5;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* RESPONSIVE DURATION DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    .duration-list {
+        grid-template-columns: 1fr;
+    }
+
+    .duration-item {
+        padding: 15px;
+    }
+
+    .total-time-card {
+        max-width: 100%;
+    }
+
+    .total-time-card h3 {
+        font-size: 30px;
+    }
+}
